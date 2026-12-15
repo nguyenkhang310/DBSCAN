@@ -7,7 +7,13 @@ Phân cụm quốc gia theo đặc điểm kinh tế vĩ mô, phát hiện quan 
 
 Báo cáo giữa kỳ minh họa DBSCAN tự cài đặt trên 12 điểm giả lập. [Tài liệu giữa kỳ](giua_ky/README.md).
 
-## Quy trình và phân công
+## Notebook cuối kỳ
+
+[Notebook DBSCAN cuối kỳ](cuoi_ky/Nhom17_DBSCAN_CuoiKy.ipynb) gồm ba chương theo mẫu báo cáo: Lý thuyết liên quan, Mô tả hệ thống và Kết luận. Dữ liệu WDI được đọc từ Google Drive, các bước xử lý và đánh giá chạy trong cùng notebook.
+
+[Dàn ý và phân công viết báo cáo](D%C3%80N%20%C3%9D%20B%C3%81O%20C%C3%81O).
+
+## Notebook thành phần
 
 | Thứ tự | Thành viên | Notebook |
 | --- | --- | --- |
@@ -16,7 +22,7 @@ Báo cáo giữa kỳ minh họa DBSCAN tự cài đặt trên 12 điểm giả 
 | 03 | Khoa | [Đánh giá và so sánh](Khoa/notebook/03_danh_gia_va_so_sanh.ipynb) |
 | 04 | Đức | [Việt Nam, Đông Nam Á và bản đồ](Duc/notebook/04_phan_tich_viet_nam.ipynb) |
 
-Chạy theo thứ tự **01 → 02 → 03 → 04**. Toàn bộ code nằm trong notebook, không có file `.py`.
+Các notebook thành phần được tổng hợp trong notebook cuối kỳ.
 
 ## Cài đặt và chạy
 
@@ -33,7 +39,7 @@ jupyter notebook
 
 Windows: tạo môi trường bằng `py -3.12 -m venv .venv`, kích hoạt bằng `.\.venv\Scripts\Activate.ps1`.
 
-Trong Jupyter hoặc VS Code, chọn kernel `.venv`, mở từng notebook và **Restart Kernel → Run All**. Có thể mở từ gốc repo hoặc thư mục notebook. Dữ liệu và bản đồ đã lưu sẵn; chạy không cần Internet sau khi cài thư viện.
+Trong Jupyter hoặc VS Code, chọn kernel `.venv`, mở `cuoi_ky/Nhom17_DBSCAN_CuoiKy.ipynb` và **Restart Kernel → Run All**. Notebook cần kết nối Internet để đọc gói dữ liệu từ Drive.
 
 ## Dữ liệu và bàn giao
 
@@ -48,6 +54,7 @@ Khóa bàn giao là **`country` + `year`**, mỗi khóa một hàng. Mô hình d
 
 | Nơi lưu | Nội dung |
 | --- | --- |
+| `cuoi_ky/` | Notebook cuối kỳ đã gộp toàn bộ quy trình |
 | `du_lieu/` | Dữ liệu gốc, sạch, chuẩn hóa, ranh giới bản đồ |
 | `Duc/`, `Khang/`, `Khoa/` | Notebook và biểu đồ từng người |
 | `ket_qua_chung/dbscan/` | Nhãn toàn panel, tham số, Grid Search, độ nhạy và kiểm định ngoài mẫu |
