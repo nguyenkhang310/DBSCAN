@@ -7,11 +7,11 @@ Phân cụm quốc gia theo đặc điểm kinh tế vĩ mô, phát hiện quan 
 
 Báo cáo giữa kỳ minh họa DBSCAN tự cài đặt trên 12 điểm giả lập. [Tài liệu giữa kỳ](giua_ky/README.md).
 
-## Notebook cuối kỳ
+## Báo cáo cuối kỳ
 
-[Notebook DBSCAN cuối kỳ](cuoi_ky/Nhom17_DBSCAN_CuoiKy.ipynb) gồm ba chương theo mẫu báo cáo: Lý thuyết liên quan, Mô tả hệ thống và Kết luận. Dữ liệu WDI được đọc từ Google Drive, các bước xử lý và đánh giá chạy trong cùng notebook.
+[Báo cáo Word](bao_cao/Nhóm%2017_DBSCAN_Báo%20cáo%20cuối%20kỳ.docx) · [Notebook Jupyter](cuoi_ky/Nhóm%2017_DBSCAN_Notebook.ipynb) · [Dàn ý và phân công](D%C3%80N%20%C3%9D%20B%C3%81O%20C%C3%81O)
 
-[Dàn ý và phân công viết báo cáo](D%C3%80N%20%C3%9D%20B%C3%81O%20C%C3%81O).
+Notebook đọc dữ liệu WDI từ Google Drive, xử lý dữ liệu, chạy DBSCAN và đánh giá kết quả trên 2.315 quan sát của 162 nền kinh tế.
 
 ## Notebook thành phần
 
@@ -39,7 +39,7 @@ jupyter notebook
 
 Windows: tạo môi trường bằng `py -3.12 -m venv .venv`, kích hoạt bằng `.\.venv\Scripts\Activate.ps1`.
 
-Trong Jupyter hoặc VS Code, chọn kernel `.venv`, mở `cuoi_ky/Nhom17_DBSCAN_CuoiKy.ipynb` và **Restart Kernel → Run All**. Notebook cần kết nối Internet để đọc gói dữ liệu từ Drive.
+Trong Jupyter hoặc VS Code, mở `cuoi_ky/Nhóm 17_DBSCAN_Notebook.ipynb`, chọn kernel của môi trường `.venv` và **Restart Kernel → Run All**. Notebook cần kết nối Internet để đọc gói dữ liệu từ Drive.
 
 ## Dữ liệu và bàn giao
 
